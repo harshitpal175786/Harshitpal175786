@@ -1,47 +1,23 @@
-<a href="https://harshitpal.tech">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-    <img src="images/banner-light.svg" alt="Harshit Pal, software developer. Web, mobile and AI." width="100%">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://harshitpal.tech">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/header-mobile-dark.svg">
+      <source media="(max-width: 600px)" srcset="images/header-mobile-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg">
+      <img src="images/header-light.svg" width="100%" alt="Harshit Pal, software developer in India. Studying B.Tech in Computer Science. Building web, mobile and AI projects.">
+    </picture>
+  </a>
+</p>
 
-Hi, I'm Harshit, a computer science student in India. I build web, mobile and AI projects, from the first idea to a working app.
+<p align="center">
+  <a href="https://harshitpal.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="images/portfolio-dark.svg"><img src="images/portfolio-light.svg" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/harshitpal01/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/linkedin-dark.svg"><img src="images/linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:developer.harshit01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/email-dark.svg"><img src="images/email-light.svg" alt="Email"></picture></a>
+</p>
 
-**[Portfolio](https://harshitpal.tech)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/harshitpal01/)** &nbsp;·&nbsp; **[Email](mailto:developer.harshit01@gmail.com)**
-
-### Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/harshitpal175786/RecoverIQ"><img src="images/recoveriq.png" alt="RecoverIQ dashboard with demo payment data"></a>
-      <br><b><a href="https://github.com/harshitpal175786/RecoverIQ">RecoverIQ</a></b>
-      <br>Decides what to do after a payment fails: retry, wait, send a link or call a human.
-      <br><sub>Python, FastAPI, SQLite</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/harshitpal175786/infinityvault"><img src="images/infinityvault.png" alt="InfinityVault app showing photos, collections and search"></a>
-      <br><b><a href="https://github.com/harshitpal175786/infinityvault">InfinityVault</a></b>
-      <br>A private, self-hosted photo library with web and mobile apps.
-      <br><sub>Flutter, React, FastAPI, SQLite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/harshitpal175786/Indian-Sign-Language-Recognition-System"><img src="images/isl.png" alt="Home page of the Indian Sign Language learning site"></a>
-      <br><b><a href="https://github.com/harshitpal175786/Indian-Sign-Language-Recognition-System">Indian Sign Language Recognition</a></b>
-      <br>Recognises signs, with learning pages for letters, numbers and common words.
-      <br><sub>Python, Next.js, TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/harshitpal175786/TrapDSA-Tracker"><img src="images/trapdsa.png" alt="TrapDSA Tracker problem list"></a>
-      <br><b><a href="https://github.com/harshitpal175786/TrapDSA-Tracker">TrapDSA Tracker</a></b>
-      <br>Spaced repetition for practising data structures and algorithms.
-      <br><sub>Python, JavaScript</sub>
-    </td>
-  </tr>
-</table>
-
-### Tools I use
-
-Python, JavaScript, TypeScript, SQL, React, Next.js, FastAPI, Node.js, Flutter, PostgreSQL, Git and Linux
+<p align="center">
+  <a href="https://github.com/harshitpal175786/RecoverIQ"><picture><source media="(prefers-color-scheme: dark)" srcset="images/recoveriq-dark.png"><img src="images/recoveriq-light.png" alt="RecoverIQ: decides what to do after a payment fails" width="418"></picture></a>
+  <a href="https://github.com/harshitpal175786/infinityvault"><picture><source media="(prefers-color-scheme: dark)" srcset="images/infinityvault-dark.png"><img src="images/infinityvault-light.png" alt="InfinityVault: a private, self-hosted photo library" width="418"></picture></a>
+  <a href="https://github.com/harshitpal175786/Indian-Sign-Language-Recognition-System"><picture><source media="(prefers-color-scheme: dark)" srcset="images/isl-dark.png"><img src="images/isl-light.png" alt="Indian Sign Language Recognition: recognises signs, with learning pages" width="418"></picture></a>
+  <a href="https://github.com/harshitpal175786/TrapDSA-Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="images/trapdsa-dark.png"><img src="images/trapdsa-light.png" alt="TrapDSA Tracker: spaced repetition for data structures and algorithms" width="418"></picture></a>
+</p>
